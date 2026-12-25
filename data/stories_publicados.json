@@ -1,22 +1,5 @@
 [
   {
-    "id": "21497804431",
-    "arquivo": "docs/stories/21497804431.jpg",
-    "nome": "Carregador Turbo 50W Carregador Rápido Super Rápido Acompanha cabo USB C",
-    "criado_em": "2026-11-13T04:41:07.662070-03:00",
-    "media_id": "18060192827565197",
-    "publicado_em": "2026-11-13T04:41:11.877853-03:00"
-  },
-  {
-    "id": "23297911322",
-    "arquivo": "docs/stories/23297911322.jpg",
-    "nome": "Calculadora Colorida Morandi De 12 Dígitos Teclado Mecânico De Ponto Grande Esco",
-    "criado_em": "2026-11-13T15:29:36.864363-03:00",
-    "tentativas": 1,
-    "media_id": "18078941519566802",
-    "publicado_em": "2026-11-13T21:17:21.929420-03:00"
-  },
-  {
     "id": "23399043568",
     "arquivo": "docs/stories/23399043568.jpg",
     "nome": "Fone Bluetooth Pro5 Premium | Imersão Total c Cancelamento Ruído Qualidade Super",
@@ -1600,5 +1583,21 @@
     "criado_em": "2026-12-24T20:27:55.349285-03:00",
     "media_id": "18137622739684915",
     "publicado_em": "2026-12-24T20:28:12.924924-03:00"
+  },
+  {
+    "id": "20997735891",
+    "arquivo": "docs/stories/20997735891.jpg",
+    "nome": "Relógio Digital Led Masculino e Feminino Eletronic WR Todas as Cores",
+    "criado_em": "2026-12-25T04:32:32.291331-03:00",
+    "media_id": "18116690144224741",
+    "publicado_em": "2026-12-25T04:32:36.307801-03:00"
+  },
+  {
+    "id": "20997735891",
+    "arquivo": "docs/stories/20997735891.jpg",
+    "nome": "Relógio Digital Led Masculino e Feminino Eletronic WR Todas as Cores",
+    "criado_em": "2026-12-25T04:32:32.646819-03:00",
+    "media_id": "17975686715961865",
+    "publicado_em": "2026-12-25T04:32:36.307801-03:00"
   }
 ]
