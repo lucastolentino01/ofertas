@@ -1,21 +1,5 @@
 [
   {
-    "id": "48717947960",
-    "arquivo": "docs/stories/48717947960.jpg",
-    "nome": "Fone De Ouvido Inpods 13 Bluetooth Sem Fio Com Microfone Fones esportivos Adequa",
-    "criado_em": "2026-11-16T04:44:38.932340-03:00",
-    "media_id": "18645609823048404",
-    "publicado_em": "2026-11-16T04:44:43.185980-03:00"
-  },
-  {
-    "id": "23893313838",
-    "arquivo": "docs/stories/23893313838.jpg",
-    "nome": "Fone de Ouvido Sem Fio Bluetooth com Condução Óssea/Compacto e Leve/Resistente a",
-    "criado_em": "2026-11-16T17:53:45.370046-03:00",
-    "media_id": "18125404504938590",
-    "publicado_em": "2026-11-16T17:53:50.877303-03:00"
-  },
-  {
     "id": "22693960720",
     "arquivo": "docs/stories/22693960720.jpg",
     "nome": "Bluetooth Sem fio Fone de ouvido Ergonômico TWS Suporte Orelha Pendurada Anti-qu",
@@ -1599,5 +1583,21 @@
     "criado_em": "2026-12-26T13:52:30.084682-03:00",
     "media_id": "18115133066264408",
     "publicado_em": "2026-12-26T13:52:34.636947-03:00"
+  },
+  {
+    "id": "22194360521",
+    "arquivo": "docs/stories/22194360521.jpg",
+    "nome": "Teclado Mecanico TGT Sherman V3 C1, Rainbow, ABNT2, Switch Vermelho, Preto, TGT-",
+    "criado_em": "2026-12-26T17:45:44.903154-03:00",
+    "media_id": "18503401000129044",
+    "publicado_em": "2026-12-26T17:45:49.296868-03:00"
+  },
+  {
+    "id": "22693960720",
+    "arquivo": "docs/stories/22693960720.jpg",
+    "nome": "Bluetooth Sem fio Fone de ouvido Ergonômico TWS Suporte Orelha Pendurada Anti-qu",
+    "criado_em": "2026-12-26T17:45:45.020971-03:00",
+    "media_id": "17920289100591160",
+    "publicado_em": "2026-12-26T17:45:49.296868-03:00"
   }
 ]
