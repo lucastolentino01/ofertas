@@ -1,21 +1,5 @@
 [
   {
-    "id": "23098206566",
-    "arquivo": "docs/stories/23098206566.jpg",
-    "nome": "Corrente E Pulseira 4mm Banhado Prata 925 Masculina 60cm Top 11 rn",
-    "criado_em": "2026-11-26T06:17:17.314709-03:00",
-    "media_id": "18578164018078452",
-    "publicado_em": "2026-11-26T06:17:20.962152-03:00"
-  },
-  {
-    "id": "58267842099",
-    "arquivo": "docs/stories/58267842099.jpg",
-    "nome": "Tênis Masculino Estilo Skate Preto e Branco Para Dia a Dia e Lazer",
-    "criado_em": "2026-11-26T17:06:51.554480-03:00",
-    "media_id": "18122417194772579",
-    "publicado_em": "2026-11-26T17:06:56.059190-03:00"
-  },
-  {
     "id": "23198323478",
     "arquivo": "docs/stories/23198323478.jpg",
     "nome": "Tênis Casual Feminino Branco Masculino Conforto Premium Academia Leve Macio Orig",
@@ -1599,5 +1583,21 @@
     "criado_em": "2026-12-31T21:12:05.375668-03:00",
     "media_id": "18085570475401336",
     "publicado_em": "2026-12-31T21:12:20.675675-03:00"
+  },
+  {
+    "id": "20997735891",
+    "arquivo": "docs/stories/20997735891.jpg",
+    "nome": "Relógio Digital Led Masculino e Feminino Eletronic WR Todas as Cores",
+    "criado_em": "2027-01-01T04:58:44.193393-03:00",
+    "media_id": "18084965927776400",
+    "publicado_em": "2027-01-01T04:58:48.595098-03:00"
+  },
+  {
+    "id": "20997735891",
+    "arquivo": "docs/stories/20997735891.jpg",
+    "nome": "Relógio Digital Led Masculino e Feminino Eletronic WR Todas as Cores",
+    "criado_em": "2027-01-01T04:58:44.293047-03:00",
+    "media_id": "17984117985179167",
+    "publicado_em": "2027-01-01T04:58:48.595098-03:00"
   }
 ]
