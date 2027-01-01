@@ -1,21 +1,5 @@
 [
   {
-    "id": "23198323478",
-    "arquivo": "docs/stories/23198323478.jpg",
-    "nome": "Tênis Casual Feminino Branco Masculino Conforto Premium Academia Leve Macio Orig",
-    "criado_em": "2026-11-26T17:06:51.695653-03:00",
-    "media_id": "18232248652339149",
-    "publicado_em": "2026-11-26T17:06:56.059190-03:00"
-  },
-  {
-    "id": "22792809253",
-    "arquivo": "docs/stories/22792809253.jpg",
-    "nome": "Fone de Ouvido Sem Fio  PRO5 airpods Com Cancelamento De Ruído Bluetooth Pop-Up ",
-    "criado_em": "2026-11-27T00:35:42.519059-03:00",
-    "media_id": "18128106320050316",
-    "publicado_em": "2026-11-27T00:35:49.687549-03:00"
-  },
-  {
     "id": "22298383797",
     "arquivo": "docs/stories/22298383797.jpg",
     "nome": "Kit Relógio Masculino Banhado a Ouro 18k Dourado Original Luxo + Corrente em Aço",
@@ -1599,5 +1583,21 @@
     "criado_em": "2027-01-01T04:58:44.293047-03:00",
     "media_id": "17984117985179167",
     "publicado_em": "2027-01-01T04:58:48.595098-03:00"
+  },
+  {
+    "id": "43663775783",
+    "arquivo": "docs/stories/43663775783.jpg",
+    "nome": "Relógio Digital Quadrado De Negócios Masculino Para Homens Com Calendário , Puls",
+    "criado_em": "2027-01-01T15:51:46.525028-03:00",
+    "media_id": "17919081423574835",
+    "publicado_em": "2027-01-01T15:51:52.661187-03:00"
+  },
+  {
+    "id": "23198456192",
+    "arquivo": "docs/stories/23198456192.jpg",
+    "nome": "Relógio Masculino Sport Digital e Analógico Super Resistente",
+    "criado_em": "2027-01-01T15:51:47.131864-03:00",
+    "media_id": "18188449291435855",
+    "publicado_em": "2027-01-01T15:51:52.661187-03:00"
   }
 ]
