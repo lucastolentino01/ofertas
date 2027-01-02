@@ -1,21 +1,5 @@
 [
   {
-    "id": "22298383797",
-    "arquivo": "docs/stories/22298383797.jpg",
-    "nome": "Kit Relógio Masculino Banhado a Ouro 18k Dourado Original Luxo + Corrente em Aço",
-    "criado_em": "2026-11-27T00:35:42.758959-03:00",
-    "media_id": "18114357023229084",
-    "publicado_em": "2026-11-27T00:35:49.687549-03:00"
-  },
-  {
-    "id": "24945464349",
-    "arquivo": "docs/stories/24945464349.jpg",
-    "nome": "Bolsa de corrida esportiva feminina/masculina, bolsa esportiva, cinto invisível ",
-    "criado_em": "2026-11-27T06:32:58.636349-03:00",
-    "media_id": "17935285692167119",
-    "publicado_em": "2026-11-27T06:33:04.017763-03:00"
-  },
-  {
     "id": "52164047340",
     "arquivo": "docs/stories/52164047340.jpg",
     "nome": "Tênis Masculino Esportivo Academia Caminhada Corrida Leve Confortável Preto Verd",
@@ -1599,5 +1583,21 @@
     "criado_em": "2027-01-01T15:51:47.131864-03:00",
     "media_id": "18188449291435855",
     "publicado_em": "2027-01-01T15:51:52.661187-03:00"
+  },
+  {
+    "id": "58254991731",
+    "arquivo": "docs/stories/58254991731.jpg",
+    "nome": "Kit Corrente Masculina Fígaro 3x1 60cm + Pulseira em Aço Inoxidável Prateado",
+    "criado_em": "2027-01-01T21:36:17.643164-03:00",
+    "media_id": "18155635756564566",
+    "publicado_em": "2027-01-01T21:36:31.107820-03:00"
+  },
+  {
+    "id": "55755839549",
+    "arquivo": "docs/stories/55755839549.jpg",
+    "nome": "Bolsa De Cintura Ultraelástica Feminina – Cinto De Corrida Fitness Leve Para Esp",
+    "criado_em": "2027-01-01T21:36:18.346677-03:00",
+    "media_id": "18139656340781674",
+    "publicado_em": "2027-01-01T21:36:31.107820-03:00"
   }
 ]
